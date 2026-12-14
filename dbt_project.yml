@@ -1,1 +1,10 @@
+name: repro_142879
+version: "1.0.0"
+config-version: 2
+profile: default
 
+model-paths: ["models"]
+
+models:
+  repro_142879:
+    +materialized: view
